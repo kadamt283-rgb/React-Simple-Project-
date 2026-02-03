@@ -1,0 +1,14 @@
+{
+    "name": "electro-mern",
+    "version": "1.0.0",
+    "description": "Electro-Bootstrap MERN Full Stack",
+    "scripts": {
+        "server": "npm run dev --prefix server",
+        "client": "npm run dev --prefix client",
+        "dev": "concurrently \"npm run server\" \"npm run client\"",
+        "seed": "node server/seed.js"
+    },
+    "dependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
